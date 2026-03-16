@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sistema de Avaliação de Redações ENEM - Enviar Redação">
+  <title>Enviar Redação - Avaliação de Redações ENEM</title>
+  
+  <!-- Fontes do Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Arquivo CSS Externo -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="conteudo-principal-branco">
+  
+  <!-- Cabeçalho da Aplicação -->
+  <header class="cabecalho" role="banner">
+    <div class="cabecalho-conteudo">
+      
+      <!-- Logo e Título -->
+      <div class="cabecalho-esquerda">
+        <div class="logo">
+          <img src="img/IFSC_horizontal_fundo_transparente.png"
+               alt="Logo do Instituto Federal de Santa Catarina">
+        </div>
+        <h1 class="titulo-principal-cabecalho">Avaliação de Redações ENEM</h1>
+      </div>
+      
+      <!-- Botões de Navegação -->
+      <nav class="cabecalho-botoes" aria-label="Navegação principal">
+        <a href="index.html" 
+           class="botao-cabecalho"
+           aria-label="Sair da plataforma">
+          <!-- Ícone Sair -->
+          <svg width="18" height="18" fill="none" viewBox="0 0 29 29" aria-hidden="true">
+            <path d="M10.7916 26.5833H5.95829C5.32372 26.5833 4.71502 26.3311 4.26806 25.8842C3.8211 25.4372 3.56885 24.8285 3.56885 24.1939V10.7273C3.56885 10.4178 3.63069 10.1116 3.75053 9.82715C3.87037 9.54268 4.04575 9.28524 4.26641 9.07092L12.4997 1.2615C12.9486 0.828261 13.5568 0.583333 14.1914 0.583333C14.826 0.583333 15.4342 0.828261 15.8831 1.2615L24.1164 9.07092C24.3371 9.28524 24.5125 9.54268 24.6323 9.82715C24.7522 10.1116 24.814 10.4178 24.814 10.7273V24.1939C24.814 24.8285 24.5618 25.4372 24.1148 25.8842C23.6679 26.3311 23.0592 26.5833 22.4246 26.5833H17.5913" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+            <path d="M10.7916 19.3833V26.5833H17.5916V19.3833C17.5916 18.4328 17.2138 17.5211 16.5418 16.8492C15.8699 16.1772 14.9582 15.7994 14.0078 15.7994C13.0573 15.7994 12.1456 16.1772 11.4737 16.8492C10.8018 17.5211 10.424 18.4328 10.424 19.3833" fill="black"/>
+          </svg>
+          <span>Sair</span>
+        </a>
+      </nav>
+      
+    </div>
+  </header>
+
+  <!-- Conteúdo Principal -->
+  <main id="conteudo-principal" class="conteudo-principal">
+    
+    <!-- Cabeçalho da Página -->
+    <div class="cabecalho-pagina">
+      <h2 class="titulo-pagina">Envie sua Redação</h2>
+      <p class="subtitulo-pagina">
+        Tire uma foto clara da sua redação e receba feedback detalhado em minutos
+      </p>
+    </div>
+
+    <!-- Grid de Conteúdo -->
+    <div class="grid-conteudo">
+      
+      <!-- Seção do Formulário -->
+      <section class="secao-formulario" aria-label="Formulário de envio de redação">
+        
+        <!-- Pergunta: Como enviar? -->
+        <fieldset>
+          <legend class="label-formulario">Como deseja enviar sua redação?</legend>
+          
+          <div class="grupo-opcoes">
+            
+            <!-- Opção Upload -->
+            <div class="opcao-radio">
+              <input 
+                type="radio" 
+                id="metodo-upload" 
+                name="metodo-envio" 
+                value="upload"
+                aria-describedby="descricao-metodo-upload"
+              >
+              <label for="metodo-upload">Fazer upload de arquivo (foto)</label>
+            </div>
+            
+            <!-- Opção Digitar -->
+            <div class="opcao-radio">
+              <input 
+                type="radio" 
+                id="metodo-digitar" 
+                name="metodo-envio" 
+                value="digitar" 
+                checked
+                aria-describedby="descricao-metodo-digitar"
+              >
+              <label for="metodo-digitar">Digitar texto</label>
+            </div>
+          </div>
+          
+          <span id="descricao-metodo-upload" class="visualmente-oculto">
+            Envie uma foto da sua redação manuscrita
+          </span>
+          <span id="descricao-metodo-digitar" class="visualmente-oculto">
+            Digite o texto da sua redação diretamente no campo de texto
+          </span>
+        </fieldset>
+
+        <!-- Título da Área de Texto -->
+        <label for="area-texto-redacao" class="label-formulario" style="margin-top: 24px;">
+          Envie uma foto ou arquivo da sua redação (PDF, JPG ou PNG)
+        </label>
+
+        <!-- Container da Área de Texto -->
+        <div class="container-area-texto">
+          <textarea 
+            id="area-texto-redacao"
+            name="texto-redacao"
+            class="area-texto" 
+            placeholder="Escreva sua redação aqui..."
+            aria-describedby="descricao-area-texto"
+            aria-label="Campo para digitar sua redação"
+          ></textarea>
+          <span id="descricao-area-texto" class="visualmente-oculto">
+            Área de texto para escrever sua redação. Máximo de 400 palavras.
+          </span>
+          
+          <!-- Área de Upload (aparece quando "upload" está selecionado) -->
+          <div class="area-upload-arquivo">
+            <input 
+              type="file" 
+              id="input-arquivo-redacao" 
+              name="arquivo-redacao"
+              accept=".jpg,.jpeg,.png,.pdf"
+              class="input-arquivo-oculto"
+              aria-label="Selecionar arquivo de redação"
+            >
+            <label for="input-arquivo-redacao" class="label-area-upload">
+              <!-- Ícone de Upload -->
+              <svg width="48" height="48" fill="none" stroke="#6b7280" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span class="texto-upload-principal">Clique ou arraste sua foto aqui</span>
+              <span class="texto-upload-secundario">Formatos aceitos: JPG, PNG, PDF (Máx: 10MB)</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Barra de Informações -->
+        <div class="barra-inferior" role="status" aria-live="polite">
+          
+          <!-- Contador de Palavras -->
+          <div class="item-barra">
+            <svg width="24" height="24" fill="black" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/>
+            </svg>
+            <span aria-label="Contador de palavras">
+              Palavras: <strong style="color: #ff1414; font-weight: 500;">0/400</strong>
+            </span>
+          </div>
+          
+          <!-- Contador de Tempo -->
+          <div class="item-barra">
+            <svg width="24" height="24" fill="none" stroke="black" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" stroke-width="1.5"/>
+              <path d="M12 6v6l4 2" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            <span aria-label="Tempo decorrido">
+              Tempo: <strong style="color: #14ae5c; font-weight: 500;">00:00</strong>
+            </span>
+          </div>
+        </div>
+
+        <!-- Botão de Enviar -->
+        <a href="analise.html" 
+           class="botao-enviar"
+           role="button"
+           aria-label="Enviar redação para correção">
+          <svg width="30" height="30" fill="white" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+          </svg>
+          Enviar para Correção
+        </a>
+        
+      </section>
+
+      <!-- Barra Lateral com Dicas -->
+      <aside class="secao-lateral" aria-label="Dicas e informações">
+        
+        <!-- Card de Dicas -->
+        <div class="cartao-informacao">
+          <h3 class="titulo-cartao">Dicas para uma Boa Foto</h3>
+          <p class="subtitulo-cartao">Siga estas orientações para melhor resultado</p>
+          
+          <div class="lista-dicas">
+            
+            <!-- Dica 1: Iluminação -->
+            <div class="item-dica">
+              <div class="icone-dica" aria-hidden="true">
+                <svg width="24" height="24" fill="none" stroke="#14AE5C" viewBox="0 0 24 24">
+                  <path d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <p class="texto-dica">Use boa iluminação natural ou artificial</p>
+            </div>
+            
+            <!-- Dica 2: Ângulo -->
+            <div class="item-dica">
+              <div class="icone-dica" aria-hidden="true">
+                <svg width="24" height="24" fill="none" stroke="#14AE5C" viewBox="0 0 24 24">
+                  <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" stroke-width="1.5"/>
+                  <path d="M9 22V12h6v10" stroke-width="1.5"/>
+                </svg>
+              </div>
+              <p class="texto-dica">Tire a foto de cima, paralela ao papel</p>
+            </div>
+            
+            <!-- Dica 3: Evitar Dobras -->
+            <div class="item-dica">
+              <div class="icone-dica" aria-hidden="true">
+                <svg width="24" height="24" fill="#14AE5C" viewBox="0 0 24 24">
+                  <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+              </div>
+              <p class="texto-dica">Evite dobras e sombras no papel</p>
+            </div>
+            
+            <!-- Dica 4: Foco -->
+            <div class="item-dica">
+              <div class="icone-dica" aria-hidden="true">
+                <svg width="24" height="24" fill="#14AE5C" viewBox="0 0 24 24">
+                  <path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                  <path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                </svg>
+              </div>
+              <p class="texto-dica">Mantenha a câmera estável e foco nítido</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card: O que você receberá -->
+        <div class="cartao-informacao">
+          <h3 class="titulo-cartao">O que você receberá</h3>
+          
+          <div class="lista-pontos">
+            <div class="item-ponto">
+              <div class="marcador-ponto marcador-verde" aria-hidden="true"></div>
+              <p class="texto-ponto">Nota total de 0 a 1000</p>
+            </div>
+            <div class="item-ponto">
+              <div class="marcador-ponto marcador-verde" aria-hidden="true"></div>
+              <p class="texto-ponto">Avaliação das 5 competências</p>
+            </div>
+            <div class="item-ponto">
+              <div class="marcador-ponto marcador-verde" aria-hidden="true"></div>
+              <p class="texto-ponto">Feedback personalizado</p>
+            </div>
+            <div class="item-ponto">
+              <div class="marcador-ponto marcador-verde" aria-hidden="true"></div>
+              <p class="texto-ponto">Sugestões de melhoria</p>
+            </div>
+          </div>
+        </div>
+        
+      </aside>
+      
+    </div>
+    
+  </main>
+  
+</body>
+</html>

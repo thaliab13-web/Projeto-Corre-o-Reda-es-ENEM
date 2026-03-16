@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sistema de Avaliação de Redações ENEM - Página de Login">
+  <title>Login - Avaliação de Redações ENEM</title>
+  
+  <!-- Fontes do Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Arquivo CSS Externo -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="pagina-login">
+  
+  <!-- Cabeçalho da Aplicação -->
+  <header class="cabecalho" role="banner">
+    <div class="cabecalho-conteudo">
+      
+      <!-- Logo e Título -->
+      <div class="cabecalho-esquerda">
+        <div class="logo">
+          <img src="img/IFSC_horizontal_fundo_transparente.png"
+               alt="Logo do Instituto Federal de Santa Catarina">
+        </div>
+        <h1 class="titulo-principal-cabecalho">Avaliação de Redações ENEM</h1>
+      </div>
+      
+    </div>
+  </header>
+
+  <!-- Container Principal da Página de Login -->
+  <div class="container-pagina-login">
+
+    <!-- Cabeçalho com Título e Subtítulo -->
+    <header class="cabecalho-login-novo">
+      <h2 class="titulo-login-novo">Sistema de Avaliação Pedagógica de Redações ENEM</h2>
+      <p class="subtitulo-login-novo">
+        Plataforma educacional de correção de redações baseada nos critérios oficiais do ENEM.
+      </p>
+    </header>
+
+    <!-- Grid Principal: Formulário + Cards -->
+    <div class="grid-login">
+      
+      <!-- Coluna Esquerda: Formulário de Login -->
+      <div class="coluna-formulario-login">
+        <div class="cartao-formulario-login">
+          
+          <!-- Título do Formulário -->
+          <h2 class="titulo-formulario-login">Entrar</h2>
+          <p class="descricao-formulario-login">Acesse sua conta para corrigir redações</p>
+
+          <!-- Formulário -->
+          <form action="dashboard.html" method="get" aria-label="Formulário de login">
+            
+            <!-- Campo E-mail -->
+            <div class="grupo-campo-login">
+              <label for="email-login" class="label-login">E-mail</label>
+              <input 
+                type="email" 
+                id="email-login" 
+                name="email"
+                class="input-login" 
+                placeholder="seu.email@exemplo.com"
+                required
+                aria-required="true"
+              >
+            </div>
+
+            <!-- Campo Senha -->
+            <div class="grupo-campo-login">
+              <label for="senha-login" class="label-login">Senha</label>
+              <input 
+                type="password" 
+                id="senha-login"
+                name="senha" 
+                class="input-login" 
+                placeholder="........"
+                required
+                aria-required="true"
+              >
+              <div class="link-esqueceu-senha">
+                <a href="#recuperar-senha">Esqueceu a senha?</a>
+              </div>
+            </div>
+
+            <!-- Link Cadastro -->
+            <div class="link-cadastro-login">
+              Não tem conta? <a href="cadastro.html">Cadastra-se</a>
+            </div>
+
+            <!-- Botão Entrar -->
+            <a href="dashboard.html" class="botao-entrar-login">Entrar</a>
+            
+          </form>
+          
+        </div>
+      </div>
+
+      <!-- Coluna Direita: Cards Informativos -->
+      <div class="coluna-cards-login">
+        
+        <!-- Card 1: Critérios Oficiais INEP -->
+        <div class="card-informativo-login">
+          <div class="icone-card-login">
+            <svg width="24" height="24" fill="none" stroke="#16a34a" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+          </div>
+          <div class="conteudo-card-login">
+            <h3 class="titulo-card-login">Critérios Oficiais INEP</h3>
+            <p class="texto-card-login">Correção baseada nas 5 competências do ENEM</p>
+          </div>
+        </div>
+
+        <!-- Card 2: Feedback Pedagógico -->
+        <div class="card-informativo-login">
+          <div class="icone-card-login">
+            <svg width="24" height="24" fill="none" stroke="#16a34a" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+            </svg>
+          </div>
+          <div class="conteudo-card-login">
+            <h3 class="titulo-card-login">Feedback Pedagógico Qualitativo</h3>
+            <p class="texto-card-login">Sugestões personalizadas para melhorar sua escrita</p>
+          </div>
+        </div>
+
+        <!-- Card 3: 100% Gratuito -->
+        <div class="card-informativo-login">
+          <div class="icone-card-login">
+            <svg width="24" height="24" fill="none" stroke="#16a34a" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+            </svg>
+          </div>
+          <div class="conteudo-card-login">
+            <h3 class="titulo-card-login">100% Gratuito</h3>
+            <p class="texto-card-login">Plataforma acessível para estudantes da rede pública</p>
+          </div>
+        </div>
+
+      </div>
+      
+    </div>
+
+    <!-- Footer -->
+    <footer class="rodape-login">
+      <p>© 2026 IFSC - Instituto Federal de Santa Catarina</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>

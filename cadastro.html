@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sistema de Avaliação de Redações ENEM - Cadastro de Estudante">
+  <title>Cadastro - Avaliação de Redações ENEM</title>
+  
+  <!-- Fontes do Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Arquivo CSS Externo -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  
+  <!-- Cabeçalho da Aplicação -->
+  <header class="cabecalho" role="banner">
+    <div class="cabecalho-conteudo">
+      
+      <!-- Logo e Título -->
+      <div class="cabecalho-esquerda">
+        <div class="logo">
+          <img src="img/IFSC_horizontal_fundo_transparente.png"
+               alt="Logo do Instituto Federal de Santa Catarina">
+        </div>
+        <h1 class="titulo-principal-cabecalho">Avaliação de Redações ENEM</h1>
+      </div>
+      
+      <!-- Botões de Navegação -->
+      <nav class="cabecalho-botoes" aria-label="Navegação principal">
+        <a href="index.html" 
+           class="botao-cabecalho"
+           aria-label="Voltar para página de login">
+          <!-- Ícone Voltar -->
+          <svg width="16" height="16" fill="none" viewBox="0 0 15 14" aria-hidden="true">
+            <path d="M13.125 7H1.875" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M7.5 12.625L1.875 7L7.5 1.375" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Voltar</span>
+        </a>
+      </nav>
+      
+    </div>
+  </header>
+
+  <!-- Conteúdo Principal -->
+  <main id="conteudo-principal" class="container-largo">
+    
+    <!-- Cartão de Cadastro -->
+    <div class="cartao-cadastro">
+      
+      <!-- Título da Página -->
+      <h1 class="titulo-secao">Informações Pessoais</h1>
+      <p class="subtitulo-secao">Seus dados nos ajudam a personalizar sua experiência de aprendizado</p>
+
+      <!-- Formulário de Cadastro -->
+      <form action="index.html" method="get" aria-label="Formulário de cadastro de estudante">
+        
+        <!-- Linha 1: Nome Completo e Email -->
+        <div class="linha-formulario">
+          
+          <!-- Campo Nome Completo -->
+          <div class="grupo-formulario">
+            <label for="campo-nome-completo" class="label-formulario">Nome Completo *</label>
+            <input 
+              type="text" 
+              id="campo-nome-completo"
+              name="nome"
+              class="campo-formulario" 
+              placeholder="Digite seu nome completo"
+              required
+              aria-required="true"
+              aria-describedby="descricao-nome"
+            >
+            <span id="descricao-nome" class="visualmente-oculto">
+              Digite seu nome completo
+            </span>
+          </div>
+
+          <!-- Campo E-mail -->
+          <div class="grupo-formulario">
+            <label for="campo-email-cadastro" class="label-formulario">Email *</label>
+            <input 
+              type="email" 
+              id="campo-email-cadastro"
+              name="email"
+              class="campo-formulario" 
+              placeholder="seu.email@exemplo.com"
+              required
+              aria-required="true"
+              aria-describedby="descricao-email-cadastro"
+            >
+            <span id="descricao-email-cadastro" class="visualmente-oculto">
+              Digite seu endereço de e-mail
+            </span>
+          </div>
+        </div>
+
+        <!-- Linha 2: Data de Nascimento e Escola Atual -->
+        <div class="linha-formulario">
+          
+          <!-- Campo Data de Nascimento -->
+          <div class="grupo-formulario">
+            <label for="campo-data-nascimento" class="label-formulario">Data de Nascimento *</label>
+            <input 
+              type="date" 
+              id="campo-data-nascimento"
+              name="data-nascimento"
+              class="campo-formulario" 
+              placeholder="dd / mm / aaaa"
+              required
+              aria-required="true"
+              aria-describedby="descricao-data-nascimento"
+            >
+            <span id="descricao-data-nascimento" class="visualmente-oculto">
+              Digite sua data de nascimento
+            </span>
+          </div>
+
+          <!-- Campo Escola Atual -->
+          <div class="grupo-formulario">
+            <label for="campo-escola-atual" class="label-formulario">Escola Atual *</label>
+            <select 
+              id="campo-escola-atual"
+              name="escola-atual"
+              class="campo-formulario"
+              required
+              aria-required="true"
+              aria-describedby="descricao-escola-atual"
+            >
+              <option value="">Selecione o tipo de escola</option>
+              <option value="publica-estadual">Escola Pública Estadual</option>
+              <option value="publica-federal">Escola Pública Federal</option>
+              <option value="publica-municipal">Escola Pública Municipal</option>
+              <option value="privada">Escola Privada</option>
+            </select>
+            <span id="descricao-escola-atual" class="visualmente-oculto">
+              Selecione o tipo de escola onde você estuda atualmente
+            </span>
+          </div>
+        </div>
+
+        <!-- Linha 3: Série/Ano Atual e Senha -->
+        <div class="linha-formulario">
+          
+          <!-- Campo Série / Ano Atual -->
+          <div class="grupo-formulario">
+            <label for="campo-serie-ano" class="label-formulario">Série/Ano Atual *</label>
+            <select 
+              id="campo-serie-ano"
+              name="serie-ano"
+              class="campo-formulario"
+              required
+              aria-required="true"
+              aria-describedby="descricao-serie-ano"
+            >
+              <option value="">Selecione sua série</option>
+              <option value="1-ano">1º ano do Ensino Médio</option>
+              <option value="2-ano">2º ano do Ensino Médio</option>
+              <option value="3-ano">3º ano do Ensino Médio</option>
+              <option value="concluido">Ensino Médio Concluído</option>
+            </select>
+            <span id="descricao-serie-ano" class="visualmente-oculto">
+              Selecione em qual série do ensino médio você está atualmente
+            </span>
+          </div>
+
+          <!-- Campo Senha -->
+          <div class="grupo-formulario">
+            <label for="campo-senha-cadastro" class="label-formulario">Senha *</label>
+            <input 
+              type="password" 
+              id="campo-senha-cadastro"
+              name="senha"
+              class="campo-formulario" 
+              placeholder="Digite sua senha"
+              required
+              aria-required="true"
+              aria-describedby="descricao-senha-cadastro"
+            >
+            <span id="descricao-senha-cadastro" class="visualmente-oculto">
+              Digite uma senha segura
+            </span>
+          </div>
+        </div>
+
+        <!-- Linha 4: Confirmar Senha -->
+        <div class="grupo-formulario">
+          <label for="campo-confirmar-senha" class="label-formulario">Confirmar Senha *</label>
+          <input 
+            type="password" 
+            id="campo-confirmar-senha"
+            name="confirmar-senha"
+            class="campo-formulario" 
+            placeholder="Digite a mesma senha novamente"
+            required
+            aria-required="true"
+            aria-describedby="descricao-confirmar-senha"
+          >
+          <span id="descricao-confirmar-senha" class="visualmente-oculto">
+            Digite a mesma senha novamente para confirmação
+          </span>
+        </div>
+
+        <!-- Pergunta: Já fez o ENEM? -->
+        <fieldset class="grupo-formulario">
+          <legend class="label-formulario">Já fez o ENEM? *</legend>
+          
+          <div style="display: flex; gap: 24px; margin-top: 12px;">
+            
+            <!-- Opção Sim -->
+            <div class="opcao-radio">
+              <input 
+                type="radio" 
+                id="opcao-enem-sim" 
+                name="fez-enem" 
+                value="sim"
+                aria-describedby="descricao-enem"
+              >
+              <label for="opcao-enem-sim">Sim</label>
+            </div>
+            
+            <!-- Opção Não -->
+            <div class="opcao-radio">
+              <input 
+                type="radio" 
+                id="opcao-enem-nao" 
+                name="fez-enem" 
+                value="nao" 
+                checked
+                aria-describedby="descricao-enem"
+              >
+              <label for="opcao-enem-nao">Não</label>
+            </div>
+          </div>
+          
+          <span id="descricao-enem" class="visualmente-oculto">
+            Indique se você já participou do Exame Nacional do Ensino Médio
+          </span>
+        </fieldset>
+
+        <!-- Campo Condicional: Nota na Redação do ENEM (aparece apenas se Sim) -->
+        <div class="grupo-formulario campo-condicional-nota-enem">
+          <label for="campo-nota-enem" class="label-formulario">Nota na Redação do ENEM (opcional)</label>
+          <input 
+            type="number" 
+            id="campo-nota-enem"
+            name="nota-enem"
+            class="campo-formulario" 
+            placeholder="Digite sua nota (0 a 1000)"
+            min="0"
+            max="1000"
+            step="1"
+            aria-describedby="descricao-nota-enem"
+          >
+          <span id="descricao-nota-enem" class="visualmente-oculto">
+            Digite sua nota da redação do ENEM, se já tiver feito a prova
+          </span>
+        </div>
+
+        <!-- Campo: Eixo Temático de Maior Dificuldade -->
+        <div class="grupo-formulario">
+          <label for="campo-eixo-tematico" class="label-formulario">Eixo Temático de Maior Dificuldade *</label>
+          <select 
+            id="campo-eixo-tematico"
+            name="eixo-tematico"
+            class="campo-formulario"
+            required
+            aria-required="true"
+            aria-describedby="descricao-eixo-tematico"
+          >
+            <option value="">Selecione uma área</option>
+            <option value="ciencias-humanas">Ciências Humanas e suas Tecnologias</option>
+            <option value="ciencias-natureza">Ciências da Natureza e suas Tecnologias</option>
+            <option value="linguagens">Linguagens, Códigos e suas Tecnologias</option>
+            <option value="matematica">Matemática e suas Tecnologias</option>
+            <option value="redacao">Redação</option>
+          </select>
+          <span id="descricao-eixo-tematico" class="visualmente-oculto">
+            Selecione o eixo temático onde você tem maior dificuldade
+          </span>
+        </div>
+
+        <!-- Checkbox: Termos de Uso -->
+        <div class="grupo-checkbox">
+          <div class="opcao-checkbox">
+            <input 
+              type="checkbox" 
+              id="aceite-termos" 
+              name="termos"
+              required
+              aria-required="true"
+              aria-describedby="descricao-termos"
+            >
+            <label for="aceite-termos">
+              Ao criar uma conta, você concorda com os 
+              <a href="#termos-uso" aria-label="Ler termos de uso">Termos de Uso</a> e 
+              <a href="#politica-privacidade" aria-label="Ler política de privacidade">Política de Privacidade</a>
+            </label>
+          </div>
+          <span id="descricao-termos" class="visualmente-oculto">
+            Você deve aceitar os termos de uso e política de privacidade para prosseguir
+          </span>
+        </div>
+
+        <!-- Botão de Finalizar Cadastro -->
+        <a href="index.html" 
+           class="botao-primario"
+           role="button"
+           aria-label="Finalizar cadastro e voltar para login">
+          Finalizar Cadastro
+        </a>
+      </form>
+      
+    </div>
+    
+  </main>
+</body>
+</html>
